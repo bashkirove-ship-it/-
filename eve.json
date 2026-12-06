@@ -1,0 +1,38 @@
+{"timestamp": "2026-12-05T10:00:01.000001+0000", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "10.0.0.5", "dest_port": 22, "alert": {"signature_id": 2001219, "signature": "ET SCAN Potential SSH Scan", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:02.000001+0000", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "10.0.0.5", "dest_port": 23, "alert": {"signature_id": 2002778, "signature": "ET SCAN Suspicious port 23", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:03.000001+0000", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "10.0.0.5", "dest_port": 445, "alert": {"signature_id": 2002778, "signature": "ET SCAN Suspicious port 445", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:04.000001+0000", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "10.0.0.5", "dest_port": 3389, "alert": {"signature_id": 2002778, "signature": "ET SCAN Suspicious port 3389", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:05.000001+0000", "event_type": "alert", "src_ip": "185.220.101.45", "dest_ip": "10.0.0.5", "dest_port": 8080, "alert": {"signature_id": 2002778, "signature": "ET SCAN Suspicious port 8080", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:06.000001+0000", "event_type": "alert", "src_ip": "45.148.10.77", "dest_ip": "10.0.0.10", "dest_port": 443, "alert": {"signature_id": 2024313, "signature": "ET MALFORMED TLS Malicious Cert", "severity": 2}}
+{"timestamp": "2026-12-05T10:00:07.000001+0000", "event_type": "alert", "src_ip": "45.148.10.77", "dest_ip": "10.0.0.10", "dest_port": 80, "alert": {"signature_id": 2019241, "signature": "ET MALWARE Known CnC Hostname", "severity": 1}}
+{"timestamp": "2026-12-05T10:00:08.000001+0000", "event_type": "alert", "src_ip": "45.148.10.77", "dest_ip": "10.0.0.10", "dest_port": 80, "alert": {"signature_id": 2019241, "signature": "ET MALWARE Known CnC Hostname", "severity": 1}}
+{"timestamp": "2026-12-05T10:00:09.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "coinminingpool-west.xx"}}
+{"timestamp": "2026-12-05T10:00:10.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-1.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:11.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-2.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:12.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-3.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:13.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-4.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:14.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-5.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:15.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-6.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:16.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-7.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:17.000001+0000", "event_type": "dns", "src_ip": "10.0.0.21", "dns": {"type": "query", "rrname": "yandex.ru"}}
+{"timestamp": "2026-12-05T10:00:18.000001+0000", "event_type": "dns", "src_ip": "10.0.0.21", "dns": {"type": "query", "rrname": "mail.ru"}}
+{"timestamp": "2026-12-05T10:00:19.000001+0000", "event_type": "dns", "src_ip": "10.0.0.21", "dns": {"type": "query", "rrname": "vk.com"}}
+{"timestamp": "2026-12-05T10:00:20.000001+0000", "event_type": "alert", "src_ip": "198.51.100.23", "dest_ip": "10.0.0.15", "dest_port": 22, "alert": {"signature_id": 2001219, "signature": "ET SCAN Potential SSH Scan", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:21.000001+0000", "event_type": "alert", "src_ip": "198.51.100.23", "dest_ip": "10.0.0.15", "dest_port": 22, "alert": {"signature_id": 2001219, "signature": "ET SCAN Potential SSH Scan", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:22.000001+0000", "event_type": "alert", "src_ip": "198.51.100.23", "dest_ip": "10.0.0.15", "dest_port": 22, "alert": {"signature_id": 2001219, "signature": "ET SCAN Potential SSH Scan", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:23.000001+0000", "event_type": "alert", "src_ip": "198.51.100.23", "dest_ip": "10.0.0.15", "dest_port": 21, "alert": {"signature_id": 2002778, "signature": "ET SCAN Suspicious port 21", "severity": 3}}
+{"timestamp": "2026-12-05T10:00:24.000001+0000", "event_type": "alert", "src_ip": "203.0.113.9", "dest_ip": "10.0.0.10", "dest_port": 445, "alert": {"signature_id": 2021767, "signature": "ET SCAN SMB Probe", "severity": 2}}
+{"timestamp": "2026-12-05T10:00:25.000001+0000", "event_type": "alert", "src_ip": "203.0.113.9", "dest_ip": "10.0.0.10", "dest_port": 445, "alert": {"signature_id": 2021767, "signature": "ET SCAN SMB Probe", "severity": 2}}
+{"timestamp": "2026-12-05T10:00:26.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-8.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:27.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-9.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:28.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-10.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:29.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-11.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:30.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-12.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:31.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-13.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:32.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-14.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:33.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-15.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:34.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-16.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:35.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-17.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:36.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-18.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:37.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-19.tunnel-xx.xyz"}}
+{"timestamp": "2026-12-05T10:00:38.000001+0000", "event_type": "dns", "src_ip": "10.0.0.20", "dns": {"type": "query", "rrname": "random-sub-20.tunnel-xx.xyz"}}

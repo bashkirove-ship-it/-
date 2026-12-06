@@ -1,0 +1,77 @@
+{
+  "generated_at": "2026-12-06T18:16:03",
+  "total_findings": 5,
+  "blocked_ips": [
+    "185.220.101.45",
+    "10.0.0.20",
+    "45.148.10.77"
+  ],
+  "findings": [
+    {
+      "type": "port_scan",
+      "ip": "185.220.101.45",
+      "detail": "5 разных портов за короткий интервал",
+      "severity": "HIGH"
+    },
+    {
+      "type": "dns_flood",
+      "ip": "10.0.0.20",
+      "detail": "21 DNS-запросов; возможен DNS-туннель",
+      "severity": "HIGH"
+    },
+    {
+      "type": "malware_signature",
+      "ip": "45.148.10.77",
+      "detail": "критичная сигнатура: ET MALWARE Known CnC Hostname (2 срабатываний)",
+      "severity": "CRITICAL"
+    },
+    {
+      "type": "vt_verdict",
+      "ip": "185.220.101.45",
+      "detail": "VirusTotal: malicious (24 движков)",
+      "severity": "HIGH"
+    },
+    {
+      "type": "vt_verdict",
+      "ip": "45.148.10.77",
+      "detail": "VirusTotal: malicious (17 движков)",
+      "severity": "HIGH"
+    }
+  ],
+  "virustotal_checks": [
+    {
+      "ip": "10.0.0.20",
+      "verdict": "clean",
+      "malicious_engines": 0,
+      "source": "demo"
+    },
+    {
+      "ip": "185.220.101.45",
+      "verdict": "malicious",
+      "malicious_engines": 24,
+      "source": "demo"
+    },
+    {
+      "ip": "45.148.10.77",
+      "verdict": "malicious",
+      "malicious_engines": 17,
+      "source": "demo"
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2021-44228",
+      "cvss": 10.0,
+      "title": "Apache Log4j RCE (Log4Shell)",
+      "source": "demo",
+      "high": true
+    },
+    {
+      "cve": "CVE-2017-0144",
+      "cvss": 8.1,
+      "title": "Windows SMBv1 EternalBlue",
+      "source": "demo",
+      "high": true
+    }
+  ]
+}

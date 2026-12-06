@@ -1,0 +1,6 @@
+﻿type,ip,severity,detail
+port_scan,185.220.101.45,HIGH,5 разных портов за короткий интервал
+dns_flood,10.0.0.20,HIGH,21 DNS-запросов; возможен DNS-туннель
+malware_signature,45.148.10.77,CRITICAL,критичная сигнатура: ET MALWARE Known CnC Hostname (2 срабатываний)
+vt_verdict,185.220.101.45,HIGH,VirusTotal: malicious (24 движков)
+vt_verdict,45.148.10.77,HIGH,VirusTotal: malicious (17 движков)
